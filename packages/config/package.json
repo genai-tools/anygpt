@@ -48,6 +48,6 @@
     "@anygpt/types": "2.0.1",
     "jiti": "2.6.1",
     "@anygpt/router": "0.6.1",
-    "minimatch": "9.0.3"
+    "minimatch": "9.0.7"
   }
 }

@@ -45,7 +45,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.19.1",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "@anygpt/config": "3.0.1",
     "@anygpt/types": "2.0.1"
   }

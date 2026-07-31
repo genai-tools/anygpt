@@ -52,6 +52,6 @@
     "@anygpt/config": "3.0.1",
     "@anygpt/mcp-discovery": "0.3.2",
     "@anygpt/mcp-logger": "0.3.0",
-    "@modelcontextprotocol/sdk": "1.20.0"
+    "@modelcontextprotocol/sdk": "1.26.0"
   }
 }
